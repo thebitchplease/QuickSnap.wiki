@@ -1,4 +1,1 @@
-
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwir6-PWxZLhAhUPiHAKHSE_Dd0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.swinburne.edu.my%2F&psig=AOvVaw0NbbBSvDHRErCINmomekMj&ust=1553233995851392)
-
-Welcome to the QuickSnap wiki!
+![sdafasf](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.secpod.com%2Fblog%2Fwp-content%2Fuploads%2F2018%2F01%2Fapple-logo.jpg&imgrefurl=https%3A%2F%2Fwww.secpod.com%2Fblog%2Fapple-security-updates-january-2018%2F&docid=OFAJ3_VlPxn68M&tbnid=LTu2dfBUgxnpAM%3A&vet=10ahUKEwispJqQxpLhAhWKsI8KHQ_LA5QQMwiZASgjMCM..i&w=1440&h=900&bih=969&biw=1920&q=apple&ved=0ahUKEwispJqQxpLhAhWKsI8KHQ_LA5QQMwiZASgjMCM&iact=mrc&uact=8)Welcome to the QuickSnap wiki!
