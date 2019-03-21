@@ -1,3 +1,3 @@
 
 Welcome to the QuickSnap wiki!
-![LOGO](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.secpod.com%2Fblog%2Fwp-content%2Fuploads%2F2018%2F01%2Fapple-logo.jpg&imgrefurl=https%3A%2F%2Fwww.secpod.com%2Fblog%2Fapple-security-updates-january-2018%2F&docid=OFAJ3_VlPxn68M&tbnid=LTu2dfBUgxnpAM%3A&vet=10ahUKEwispJqQxpLhAhWKsI8KHQ_LA5QQMwiZASgjMCM..i&w=1440&h=900&bih=969&biw=1920&q=apple&ved=0ahUKEwispJqQxpLhAhWKsI8KHQ_LA5QQMwiZASgjMCM&iact=mrc&uact=8)
+![Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXoIa3ahYfhHlJ9gmOIC8JbyjNOj-uGL_kmNk2KaEAtqyM6tsBXQ)
